@@ -14,3 +14,5 @@ riocavelle@Rio-Cavelles-MacBook-Pro ai-security-lab % source venv/bin/activate
 
 BLOCKED: Prompt Injection
 (venv) riocavelle@Rio-Cavelles-MacBook-Pro ai-security-lab % 
+
+data types and variables 
